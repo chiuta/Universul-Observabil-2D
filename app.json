@@ -3,7 +3,7 @@
   "slug": "universul-observabil-2d",
   "name": "Observable Universe · 2D · v6.3.3 · Flat Earth Edition™",
   "version": "6.3.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "2D map of the observable universe — 111 galaxies, 12 cosmic horizons, logarithmic scale. Quiz with leaderboard, LOD zoom, adaptive soundtrack, gravitational groups, permalink with full state. Satirical Flat Earth™ edition. JWST data up to z=14.44. v5.9.1 — UX & accessibility milestone: universal localStorage preferences (CVD, layers, sound, volume persist across sessions); prefers-reduced-motion respected in flyTo / Andromeda / autoRotate; new GUIDE tab 'Simulation Limits' (epistemic honesty); heatmap boost (logarithmic normalization + Gaussian kernel). v5.12.7 — interface in 8 languages (ro, en, fr, it, es, pt, de, hu) with a discreet language selector.",
   "egress": [],
   "permissions": [
@@ -17,8 +17,8 @@
     "universul-observabil-2d.favs",
     "universul-observabil-2d.lang"
   ],
-  "sizeBytes": 1696422,
-  "sha256": "756bc67cc540c6c8d6407c61b9781157af97a357bf1c0e70f2cd1509b01f1108",
+  "sizeBytes": 1696482,
+  "sha256": "09ba85f9fc1f2bd03977609f2f4c43202fe7d4f60f0c63adf5293264bca9c206",
   "csp": {
     "present": true,
     "directives": {
@@ -33,7 +33,8 @@
       "worker-src": "'self'",
       "script-src": "'self' sha256×7",
       "connect-src": "'self'",
-      "manifest-src": "'self'"
+      "manifest-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'self'"
