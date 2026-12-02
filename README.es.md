@@ -148,7 +148,7 @@ _(English only; not yet translated into this language. Machine translation inten
 
 ## Licencia
 
-MIT — véase el archivo LICENSE
+Apache-2.0 — véase el archivo LICENSE
 
 ## Auditoría
 
@@ -163,6 +163,6 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf. La aplicación a
 
 ## Resumen
 
-Un mapa 2D interactivo del universo observable en un solo archivo, en escala logarítmica, con 111 galaxias (más el fondo CMB = 112 entradas), datos del JWST (catálogo fechado en mayo de 2026), recorrido, cuestionario con clasificación local, Potencias de 10, pantalla dividida, simulación de Andrómeda, modos para daltónicos, exportación CSV/PNG y una «Flat Earth Edition» satírica con guía integrada. 8 idiomas. Preferencias guardadas en localStorage; sin solicitudes de datos a terceros. Licencia MIT.
+Un mapa 2D interactivo del universo observable en un solo archivo, en escala logarítmica, con 111 galaxias (más el fondo CMB = 112 entradas), datos del JWST (catálogo fechado en mayo de 2026), recorrido, cuestionario con clasificación local, Potencias de 10, pantalla dividida, simulación de Andrómeda, modos para daltónicos, exportación CSV/PNG y una «Flat Earth Edition» satírica con guía integrada. 8 idiomas. Preferencias guardadas en localStorage; sin solicitudes de datos a terceros. Licencia Apache-2.0.
 
 Ronda 3: 2026-10-11 — formulaciones «a la fecha del catálogo», DOI ficticio eliminado de la guía, etiquetas bilingües para los deslizadores de filtrado.

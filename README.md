@@ -151,7 +151,7 @@ Download `index.html` and open it in a browser; it works without internet. The a
 
 ## License
 
-MIT — see the LICENSE file
+Apache-2.0 — see the LICENSE file
 
 ## Audit
 

@@ -151,7 +151,7 @@ Descarcă `index.html` și deschide-l în browser; funcționează fără interne
 
 ## Licență
 
-MIT — vezi fișierul LICENSE
+Apache-2.0 — vezi fișierul LICENSE
 
 ## Audit
 
@@ -166,6 +166,6 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf. Aplicația îl cr
 
 ## Rezumat
 
-O hartă 2D interactivă a universului observabil, într-un singur fișier, pe scară logaritmică, cu 111 galaxii (plus fundalul CMB = 112 intrări), date JWST (catalog din mai 2026), tur, test cu clasament local, Puteri ale lui Zece, ecran împărțit, simulare Andromeda, moduri pentru daltonism, export CSV/PNG și o „Ediție Pământ Plat” satirică, cu ghid integrat. 8 limbi. Preferințele se stochează în localStorage; fără cereri de date către terți. Licență MIT.
+O hartă 2D interactivă a universului observabil, într-un singur fișier, pe scară logaritmică, cu 111 galaxii (plus fundalul CMB = 112 intrări), date JWST (catalog din mai 2026), tur, test cu clasament local, Puteri ale lui Zece, ecran împărțit, simulare Andromeda, moduri pentru daltonism, export CSV/PNG și o „Ediție Pământ Plat” satirică, cu ghid integrat. 8 limbi. Preferințele se stochează în localStorage; fără cereri de date către terți. Licență Apache-2.0.
 
 Rundă 3: 2026-10-11 — formulări „la data catalogului”, DOI-ul placeholder eliminat din ghid, etichete bilingve pentru sliderele de filtrare.
