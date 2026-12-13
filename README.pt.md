@@ -155,7 +155,7 @@ Apache-2.0 — veja o ficheiro LICENSE
 Auditoria: 2026-10-10 — o único `fetch` do ficheiro está no service worker a partir de blob (cache GET, mesma origem; CSP `connect-src 'self'`); não há chamadas de dados a terceiros. A sátira é assinalada explicitamente na primeira abertura («satirical and educational… The flat Earth is not»). Os dados do catálogo (incluindo o recorde do JWST MoM-z14, z=14,44) provêm do conteúdo do autor e não foram verificados de forma independente nesta auditoria. Correções de acessibilidade: viewport (zoom permitido), etiquetas para os cursores de filtragem.
 
 ## Direitos e atribuição
-A aplicação e o código pertencem ao autor (licença MIT, veja `LICENSE`). Os dados astronómicos provêm de publicações e catálogos públicos; os direitos sobre materiais de terceiros pertencem aos respetivos titulares, e a licença MIT não os abrange. Se for titular de direitos ou pessoa mencionada e desejar uma correção ou retirada, escreva para alexio@trom.tf; respondemos em 7 dias.
+A aplicação e o código pertencem ao autor (licença Apache-2.0, veja `LICENSE`). Os dados astronómicos provêm de publicações e catálogos públicos; os direitos sobre materiais de terceiros pertencem aos respetivos titulares, e a licença Apache-2.0 não os abrange. Se for titular de direitos ou pessoa mencionada e desejar uma correção ou retirada, escreva para alexio@trom.tf; respondemos em 7 dias.
 
 ## Autor
 

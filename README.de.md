@@ -155,13 +155,13 @@ Apache-2.0 — siehe Datei LICENSE
 Audit: 2026-10-10 — der einzige `fetch` in der Datei befindet sich im Blob-Service-Worker (GET-Cache, same-origin; CSP `connect-src 'self'`); es gibt keine Datenaufrufe an Dritte. Die Satire wird beim ersten Öffnen ausdrücklich gekennzeichnet („satirical and educational… The flat Earth is not“). Die Daten im Katalog (einschließlich des JWST-Rekords MoM-z14, z=14,44) stammen aus den Inhalten des Autors und wurden in diesem Audit nicht unabhängig überprüft. Korrekturen zur Barrierefreiheit: Viewport (Zoom erlaubt), Beschriftungen für die Filterregler.
 
 ## Rechte und Quellenangabe
-Die Anwendung und der Code gehören dem Autor (MIT-Lizenz, siehe `LICENSE`). Die astronomischen Daten stammen aus öffentlichen Veröffentlichungen und Katalogen; die Rechte an Materialien Dritter liegen bei deren Inhabern, und die MIT-Lizenz deckt sie nicht ab. Wenn du Rechteinhaber oder eine erwähnte Person bist und eine Berichtigung oder Entfernung wünschst, schreibe an alexio@trom.tf; wir antworten innerhalb von 7 Tagen.
+Die Anwendung und der Code gehören dem Autor (Apache-2.0-Lizenz, siehe `LICENSE`). Die astronomischen Daten stammen aus öffentlichen Veröffentlichungen und Katalogen; die Rechte an Materialien Dritter liegen bei deren Inhabern, und die Apache-2.0-Lizenz deckt sie nicht ab. Wenn du Rechteinhaber oder eine erwähnte Person bist und eine Berichtigung oder Entfernung wünschst, schreibe an alexio@trom.tf; wir antworten innerhalb von 7 Tagen.
 
 ## Autor
 
 Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf. Die Anwendung nennt den Autor zusammen mit ARES (ares.org.ro) und dem Centrul StrING.
 
 ## Zusammenfassung
-Eine interaktive 2D-Karte des beobachtbaren Universums in einer einzigen Datei, in logarithmischem Maßstab, mit 111 Galaxien (plus CMB-Hintergrund = 112 Einträge), JWST-Daten (Katalog datiert auf Mai 2026), Tour, Quiz mit lokaler Bestenliste, Zehnerpotenzen, geteiltem Bildschirm, Andromeda-Simulation, Modi für Farbfehlsichtige, CSV-/PNG-Export und einer satirischen „Flat Earth Edition“ mit integriertem Leitfaden. 8 Sprachen. Einstellungen in localStorage gespeichert; keine Datenanfragen an Dritte. MIT-Lizenz.
+Eine interaktive 2D-Karte des beobachtbaren Universums in einer einzigen Datei, in logarithmischem Maßstab, mit 111 Galaxien (plus CMB-Hintergrund = 112 Einträge), JWST-Daten (Katalog datiert auf Mai 2026), Tour, Quiz mit lokaler Bestenliste, Zehnerpotenzen, geteiltem Bildschirm, Andromeda-Simulation, Modi für Farbfehlsichtige, CSV-/PNG-Export und einer satirischen „Flat Earth Edition“ mit integriertem Leitfaden. 8 Sprachen. Einstellungen in localStorage gespeichert; keine Datenanfragen an Dritte. Apache-2.0-Lizenz.
 
 Runde 3: 2026-10-11 — Formulierungen „zum Katalogdatum“, fiktiver DOI aus dem Leitfaden entfernt, zweisprachige Beschriftungen für die Filterregler.

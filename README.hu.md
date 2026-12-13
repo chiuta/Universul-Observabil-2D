@@ -155,13 +155,13 @@ Apache-2.0 — lásd a LICENSE fájlt
 Audit: 2026-10-10 — a fájl egyetlen `fetch` hívása a blobból származó service workerben van (GET gyorsítótár, azonos eredet; CSP `connect-src 'self'`); harmadik felek felé nincs adatlekérés. A szatírát az első megnyitáskor kifejezetten jelzi („satirical and educational… The flat Earth is not”). A katalógus adatai (a JWST MoM-z14, z=14,44 rekordot is beleértve) a szerző tartalmából származnak, és ebben az auditban nem ellenőriztük őket függetlenül. Hozzáférhetőségi javítások: viewport (nagyítás engedélyezve), címkék a szűrőcsúszkákhoz.
 
 ## Jogok és forrásmegjelölés
-Az alkalmazás és a kód a szerzőé (MIT licenc, lásd `LICENSE`). A csillagászati adatok nyilvános publikációkból és katalógusokból származnak; a harmadik felek anyagaira vonatkozó jogok a jogtulajdonosokat illetik, és az MIT licenc nem terjed ki rájuk. Ha jogtulajdonos vagy említett személy vagy, és helyesbítést vagy eltávolítást kérsz, írj az alexio@trom.tf címre; 7 napon belül válaszolunk.
+Az alkalmazás és a kód a szerzőé (Apache-2.0 licenc, lásd `LICENSE`). A csillagászati adatok nyilvános publikációkból és katalógusokból származnak; a harmadik felek anyagaira vonatkozó jogok a jogtulajdonosokat illetik, és az Apache-2.0 licenc nem terjed ki rájuk. Ha jogtulajdonos vagy említett személy vagy, és helyesbítést vagy eltávolítást kérsz, írj az alexio@trom.tf címre; 7 napon belül válaszolunk.
 
 ## Szerző
 
 Alexio — Alexandru-Ionuț Chiuță, kapcsolat: alexio@trom.tf. Az alkalmazás a szerzőt az ARES-szel (ares.org.ro) és a Centrul StrING-gel együtt tünteti fel.
 
 ## Összefoglaló
-A megfigyelhető univerzum egyfájlos interaktív 2D-s térképe logaritmikus skálán, 111 galaxissal (plusz a CMB-háttér = 112 bejegyzés), JWST-adatokkal (a katalógus 2026 májusi keltezésű), túrával, helyi ranglistás kvízzel, a 10 hatványaival, osztott képernyővel, Androméda-szimulációval, színtévesztő módokkal, CSV-/PNG-exporttal és egy szatirikus „Flat Earth Edition” kiadással beépített útmutatóval. 8 nyelv. A beállítások a localStorage-ban tárolódnak; harmadik felek felé nincs adatlekérés. MIT licenc.
+A megfigyelhető univerzum egyfájlos interaktív 2D-s térképe logaritmikus skálán, 111 galaxissal (plusz a CMB-háttér = 112 bejegyzés), JWST-adatokkal (a katalógus 2026 májusi keltezésű), túrával, helyi ranglistás kvízzel, a 10 hatványaival, osztott képernyővel, Androméda-szimulációval, színtévesztő módokkal, CSV-/PNG-exporttal és egy szatirikus „Flat Earth Edition” kiadással beépített útmutatóval. 8 nyelv. A beállítások a localStorage-ban tárolódnak; harmadik felek felé nincs adatlekérés. Apache-2.0 licenc.
 
 3. kör: 2026-10-11 — „a katalógus dátuma szerint” megfogalmazások, a fiktív DOI eltávolítva az útmutatóból, kétnyelvű címkék a szűrőcsúszkákhoz.

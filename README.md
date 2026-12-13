@@ -158,7 +158,7 @@ Apache-2.0 — see the LICENSE file
 Audit: 2026-10-10 — the only `fetch` in the file is in the blob service worker (GET cache, same-origin; CSP `connect-src 'self'`); there are no data calls to third parties. The satire is flagged explicitly at first opening ("satirical and educational… The flat Earth is not"). The data in the catalogue (including the JWST record MoM-z14, z=14.44) come from the author's content and were not independently verified in this audit. Accessibility fixes: viewport (zoom allowed), labels for the filter sliders.
 
 ## Rights and attribution
-The application and the code belong to the author (MIT license, see `LICENSE`). The astronomical data come from public publications and catalogues; rights to third-party materials belong to their holders, and the MIT license does not cover them. If you are a rights holder or a person mentioned and wish to have something corrected or withdrawn, write to alexio@trom.tf; we reply within 7 days.
+The application and the code belong to the author (Apache-2.0 license, see `LICENSE`). The astronomical data come from public publications and catalogues; rights to third-party materials belong to their holders, and the Apache-2.0 license does not cover them. If you are a rights holder or a person mentioned and wish to have something corrected or withdrawn, write to alexio@trom.tf; we reply within 7 days.
 
 ## Author
 
@@ -166,6 +166,6 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf. The application c
 
 ## English summary
 
-A single-file interactive 2D map of the observable universe on a logarithmic scale with 111 galaxies (plus the CMB background = 112 entries), JWST data (catalog dated May 2026), tour, quiz with local leaderboard, Powers of Ten, split screen, Andromeda simulation, colour-blind modes, CSV/PNG export and a satirical "Flat Earth Edition" with a built-in guide. 8 languages. Preferences stored in localStorage; no data requests to third parties. MIT licence.
+A single-file interactive 2D map of the observable universe on a logarithmic scale with 111 galaxies (plus the CMB background = 112 entries), JWST data (catalog dated May 2026), tour, quiz with local leaderboard, Powers of Ten, split screen, Andromeda simulation, colour-blind modes, CSV/PNG export and a satirical "Flat Earth Edition" with a built-in guide. 8 languages. Preferences stored in localStorage; no data requests to third parties. Apache-2.0 licence.
 
 Round 3: 2026-10-11 — "as of the catalogue date" wording, the placeholder DOI removed from the guide, bilingual labels for the filter sliders.
