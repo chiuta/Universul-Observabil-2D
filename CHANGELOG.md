@@ -2,6 +2,10 @@
 
 Format: SemVer (MAJOR.MINOR.PATCH). Intrările mai vechi sunt copiate din README (secțiunea „History / Changelog”), neschimbate.
 
+## Nepublicat
+
+- Export CSV (catalog și favorite): ghilimelele din text sunt dublate, valorile care ar putea fi interpretate ca formule sunt neutralizate, fișierul are BOM UTF-8 (diacritice corecte în foi de calcul), iar ambele exporturi folosesc aceeași funcție. Test nou `tests/csv-export.test.mjs`.
+
 ## 6.3.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
