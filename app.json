@@ -17,8 +17,8 @@
     "universul-observabil-2d.favs",
     "universul-observabil-2d.lang"
   ],
-  "sizeBytes": 1747480,
-  "sha256": "c1d5d3783b905bf80175deba9aa84d3be12632eaba61481cb09deb3102c8345c",
+  "sizeBytes": 1747668,
+  "sha256": "25ffefa9e126dd0ddd18c86a97867db101cffa2cb1e1790ed018c7d8e64a1d96",
   "csp": {
     "present": true,
     "directives": {
@@ -99,5 +99,16 @@
     "uv_lang",
     "uv2d_favs",
     "uv2d_prefs_v1"
-  ]
+  ],
+  "quality": {
+    "scores": {
+      "perf": 25,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
