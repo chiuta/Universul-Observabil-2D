@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "slug": "universul-observabil-2d",
-  "name": "Observable Universe · 2D · v6.4.0 · Flat Earth Edition™",
-  "version": "6.4.0",
-  "updated": "2026-12-26",
+  "name": "Observable Universe · 2D · v6.4.1 · Flat Earth Edition™",
+  "version": "6.4.1",
+  "updated": "2026-12-27",
   "description": "Harta 2D interactivă a universului observabil, pe scară logaritmică, cu 111 galaxii și fundalul cosmic CMB, în ediție satirică „Pământ Plat”.",
   "egress": [],
   "permissions": [
@@ -17,8 +17,8 @@
     "universul-observabil-2d.favs",
     "universul-observabil-2d.lang"
   ],
-  "sizeBytes": 1758634,
-  "sha256": "288348b50f648ae2af25e729ab69c6f3750e72a03e842ca0054cf2e31fa81902",
+  "sizeBytes": 1759393,
+  "sha256": "9b90c2cb948fc131a4bbb8f9600f01ea134bbf3eb2ef72a8dca5a7559028a013",
   "csp": {
     "present": true,
     "directives": {
@@ -75,7 +75,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.3",
+    "version": "1.8.4",
     "modules": [
       "core",
       "store",
